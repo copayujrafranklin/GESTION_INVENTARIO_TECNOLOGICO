@@ -1,0 +1,140 @@
+/* General */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navbar mejorado */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid #00b4d8;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+/* Tarjetas y contenedores */
+.container {
+    max-width: 1300px;
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Tabla bonita */
+.table {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.table thead {
+    background: linear-gradient(90deg, #1e2a3a, #0f172a);
+    color: white;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    padding: 14px;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: 0.2s;
+}
+
+/* Botones modernos */
+.btn {
+    border-radius: 30px;
+    padding: 6px 18px;
+    font-weight: 500;
+    transition: 0.2s;
+    margin: 3px;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border: none;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    border: none;
+    color: white;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border: none;
+}
+
+.btn-secondary {
+    background: #64748b;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Formularios */
+.form-control {
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    padding: 10px 15px;
+    transition: 0.2s;
+}
+
+.form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+}
+
+label {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+/* Títulos */
+h2 {
+    color: #0f172a;
+    font-weight: 700;
+    border-left: 5px solid #00b4d8;
+    padding-left: 18px;
+    margin-bottom: 25px;
+}
+
+/* Footer visual */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #475569;
+    font-size: 14px;
+}
